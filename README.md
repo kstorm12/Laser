@@ -16,7 +16,7 @@ and reused.
 | `research/community-settings.md` | Settings other people report, with sources and confidence |
 | `projects/<category>/<job>/` | One folder per job: `runbook.md`, `designs/`, `photos/` |
 | `logos/` | Reusable art, plus scripts that generate it |
-| `jigs/` | 3D-printable fixtures (FreeCAD source + STL) |
+| `jigs/` | 3D-printable fixtures, FreeCAD source + STL per jig. Only a README so far: first jig (`p790-cradle`) waits on head measurements |
 | `windows-pc.md` | The laser PC's git clone: setup, `update.bat` / `save.bat` |
 | `lightburn.md` | LightBurn galvo setup and EzCad2 to LightBurn term map |
 | `machine-config/` | Backups of the EzCad2 config (`markcfg7`) and lens correction |

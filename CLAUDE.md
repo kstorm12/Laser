@@ -6,4 +6,5 @@
   rules.
 - Commit rule: global `~/.claude/CLAUDE.md` (wait for "commit, sync, and push", or `/cs` /
   `/csp`).
-- FreeCAD is available through the `freecad` MCP server for jigs in `jigs/`.
+- No FreeCAD MCP server is configured (checked 2026-12-02: none in `~/.claude.json`, no repo
+  `.mcp.json`). FreeCAD itself is installed on Omarchy (`freecad`) for jigs in `jigs/`.
