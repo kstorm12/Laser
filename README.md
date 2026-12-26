@@ -1,7 +1,7 @@
 # Laser
 
 Proven settings, art, and job files for an **OMTech 50W fiber laser** (Raycus Q-switched,
-F290 lens, 200x200mm field, EzCad2, LightBurn alongside). The goal: every material gets dialed in once, written down,
+F290 lens, 200x200mm field, EzCad2; LightBurn planned). The goal: every material gets dialed in once, written down,
 and reused.
 
 ## Layout

@@ -10,9 +10,9 @@ laser settings, vector art, EzCad2 job files, and printable jigs.
 ## The machine (every setting assumes it)
 
 OMTech FMM-5RW2-US: 50W **Raycus Q-switched** fiber, 1064nm, **F290 lens**, 200x200mm field,
-rotary. Run from **EzCad2 on a Windows PC**, with LightBurn (galvo) alongside (`lightburn.md`).
-The PC keeps a git clone at `C:\Laser` and both pulls and pushes (`windows-pc.md`), so pull
-before editing; this repo is the master copy. Facts and calibration live in `machine.md`; rotary setup and its calibrated values
+rotary. Run from **EzCad2 on a Windows PC**. LightBurn (galvo) is planned alongside it, not yet
+licensed or set up (`lightburn.md`). The PC keeps a git clone at `C:\Laser` and both pulls and
+pushes (`windows-pc.md`), so pull before editing; this repo is the master copy. Facts and calibration live in `machine.md`; rotary setup and its calibrated values
 in `rotary.md`.
 
 - **Frequency 50 to 100 kHz.** That is the RFL-P50QB source's rated range; below 50 kHz
@@ -27,7 +27,7 @@ in `rotary.md`.
 
 - `materials/<material>.md` is the source of truth for settings (EzCad2 has no material
   library; pens live inside each `.ezd`). One file per material, from `materials/_template.md`.
-- Every row names lens, working distance, and status. New rows start as `STARTING POINT`; only
+- Each material file's header names lens and working distance; every row names a status. New rows start as `STARTING POINT`; only
   Kyle promotes a row to `PROVEN`, after it worked on a real piece and the photo is committed.
 - `research/community-settings.md` is sourced input for starting points, never proof.
 - Hatch defaults by goal (line distance, angles, type) are in `hatch.md`; a material file's own
@@ -52,3 +52,4 @@ PVC, vinyl, and PTFE release toxic gas under a laser. Decline settings for them 
 ## Remote
 
 `origin` is GitHub `kstorm12/Laser` only, with no Gitea mirror, by design. Keep it that way.
+The repo is **public**, by design: everything committed, photos included, is visible to anyone.
